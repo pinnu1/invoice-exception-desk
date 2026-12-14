@@ -1,0 +1,15 @@
+{
+  "case_id": "UC1-T05",
+  "decision": "escalate",
+  "reason_code": [
+    "VENDOR_BLOCKED"
+  ],
+  "amount": {
+    "value": 947423.99,
+    "tolerance": 1
+  },
+  "must_cite": [
+    "INV-20351-L5"
+  ],
+  "needs_human": true
+}

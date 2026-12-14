@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.az4c/
+__pycache__/
+*.pyc
+out/
+mock_system/
+data-pack/
+*.sqlite
+*.sqlite3
+*.db

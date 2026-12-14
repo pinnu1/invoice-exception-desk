@@ -1,0 +1,15 @@
+{
+  "case_id": "UC1-T09",
+  "decision": "escalate",
+  "reason_code": [
+    "UNKNOWN_PO"
+  ],
+  "amount": {
+    "value": 18606,
+    "tolerance": 1
+  },
+  "must_cite": [
+    "PO-6915"
+  ],
+  "needs_human": true
+}

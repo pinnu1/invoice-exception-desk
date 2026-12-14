@@ -1,0 +1,23 @@
+Invoice Exception Desk — verified offline fixture runs only
+No live API calls. Not an AZ4C editor activity recording.
+
+$ DATA_DIR=.. python -m app eval --cases ../samples --fixture-model
+UC1-S01  1.00
+UC1-S02  1.00
+UC1-S03  1.00
+UC1-S04  1.00
+UC1-S05  1.00
+Score: 100.0% over 5 cases
+
+$ DATA_DIR=.. python -m app eval --cases tests/cases --fixture-model
+UC1-T01  1.00
+UC1-T02  1.00
+UC1-T03  1.00
+UC1-T04  1.00
+UC1-T05  1.00
+UC1-T06  1.00
+UC1-T07  1.00
+UC1-T08  1.00
+UC1-T09  1.00
+UC1-T10  1.00
+Score: 100.0% over 10 cases
